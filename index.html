@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CORCAP | Próximamente</title>
+<meta name="description" content="Estamos construyendo el nuevo sitio de CORCAP Capital Investment. Mientras tanto, escribinos por WhatsApp.">
+<style>
+  :root {
+    --navy: #14213d;
+    --navy-deep: #0d1730;
+    --blue: #4a6fd6;
+    --text: #f4f6fb;
+    --muted: #b8c2dc;
+    --line: rgba(255, 255, 255, 0.14);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: radial-gradient(1200px 700px at 50% -10%, #22345f 0%, var(--navy) 45%, var(--navy-deep) 100%);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 48px 24px 24px;
+  }
+  .logo {
+    font-size: clamp(2.6rem, 8vw, 4.2rem);
+    letter-spacing: 0.04em;
+    line-height: 1;
+  }
+  .logo .cor { font-weight: 300; }
+  .logo .cap { font-weight: 800; }
+  .logo-sub {
+    margin-top: 12px;
+    font-size: 0.72rem;
+    letter-spacing: 0.42em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .divider {
+    width: 56px;
+    height: 2px;
+    background: var(--blue);
+    margin: 44px 0 36px;
+    border-radius: 2px;
+  }
+  h1 {
+    font-size: clamp(1.6rem, 4.6vw, 2.5rem);
+    font-weight: 700;
+    line-height: 1.2;
+    max-width: 18em;
+  }
+  .lead {
+    margin-top: 18px;
+    max-width: 34em;
+    font-size: clamp(1rem, 2.4vw, 1.15rem);
+    line-height: 1.6;
+    color: var(--muted);
+  }
+  .tagline {
+    margin-top: 28px;
+    font-size: 0.98rem;
+    font-style: italic;
+    color: var(--text);
+    opacity: 0.9;
+  }
+  .cta {
+    margin-top: 40px;
+    display: inline-block;
+    padding: 16px 34px;
+    border-radius: 999px;
+    background: var(--blue);
+    color: #fff;
+    font-weight: 700;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: transform 0.15s ease, background 0.15s ease;
+  }
+  .cta:hover, .cta:focus-visible { background: #5f82e6; transform: translateY(-1px); }
+  .cta:focus-visible, .social a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  .phone {
+    margin-top: 14px;
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+  footer {
+    padding: 24px;
+    text-align: center;
+    border-top: 1px solid var(--line);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .social a {
+    color: var(--text);
+    text-decoration: none;
+    border-bottom: 1px solid var(--blue);
+    padding-bottom: 2px;
+  }
+  .social a:hover { color: #fff; border-bottom-color: #fff; }
+  @media (max-width: 480px) {
+    .divider { margin: 36px 0 28px; }
+    .cta { width: 100%; max-width: 320px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo" aria-label="CORCAP"><span class="cor">COR</span><span class="cap">CAP</span></div>
+  <div class="logo-sub">Capital Investment</div>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <h1>Estamos construyendo nuestro nuevo sitio.</h1>
+  <p class="lead">Muy pronto vas a encontrar acá nuestras propiedades, proyectos y todo lo que necesitás para tomar decisiones de inversión con criterio.</p>
+  <p class="tagline">Invertimos y desarrollamos oportunidades pensadas para el futuro de las familias.</p>
+
+  <a class="cta" href="https://wa.me/595981861111" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+  <p class="phone">0981 861 111</p>
+</main>
+<footer>
+  <span class="social">Seguinos en <a href="https://www.instagram.com/corcap_investment/" target="_blank" rel="noopener">@corcap_investment</a></span>
+</footer>
+</body>
+</html>
