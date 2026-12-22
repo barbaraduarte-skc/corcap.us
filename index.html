@@ -3,132 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CORCAP | Próximamente</title>
-<meta name="description" content="Estamos construyendo el nuevo sitio de CORCAP Capital Investment. Mientras tanto, escribinos por WhatsApp.">
-<style>
-  :root {
-    --navy: #14213d;
-    --navy-deep: #0d1730;
-    --blue: #4a6fd6;
-    --text: #f4f6fb;
-    --muted: #b8c2dc;
-    --line: rgba(255, 255, 255, 0.14);
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { height: 100%; }
-  body {
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-    color: var(--text);
-    background: radial-gradient(1200px 700px at 50% -10%, #22345f 0%, var(--navy) 45%, var(--navy-deep) 100%);
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-  }
-  main {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 48px 24px 24px;
-  }
-  .logo {
-    font-size: clamp(2.6rem, 8vw, 4.2rem);
-    letter-spacing: 0.04em;
-    line-height: 1;
-  }
-  .logo .cor { font-weight: 300; }
-  .logo .cap { font-weight: 800; }
-  .logo-sub {
-    margin-top: 12px;
-    font-size: 0.72rem;
-    letter-spacing: 0.42em;
-    text-transform: uppercase;
-    color: var(--muted);
-  }
-  .divider {
-    width: 56px;
-    height: 2px;
-    background: var(--blue);
-    margin: 44px 0 36px;
-    border-radius: 2px;
-  }
-  h1 {
-    font-size: clamp(1.6rem, 4.6vw, 2.5rem);
-    font-weight: 700;
-    line-height: 1.2;
-    max-width: 18em;
-  }
-  .lead {
-    margin-top: 18px;
-    max-width: 34em;
-    font-size: clamp(1rem, 2.4vw, 1.15rem);
-    line-height: 1.6;
-    color: var(--muted);
-  }
-  .tagline {
-    margin-top: 28px;
-    font-size: 0.98rem;
-    font-style: italic;
-    color: var(--text);
-    opacity: 0.9;
-  }
-  .cta {
-    margin-top: 40px;
-    display: inline-block;
-    padding: 16px 34px;
-    border-radius: 999px;
-    background: var(--blue);
-    color: #fff;
-    font-weight: 700;
-    font-size: 1rem;
-    text-decoration: none;
-    transition: transform 0.15s ease, background 0.15s ease;
-  }
-  .cta:hover, .cta:focus-visible { background: #5f82e6; transform: translateY(-1px); }
-  .cta:focus-visible, .social a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
-  .phone {
-    margin-top: 14px;
-    font-size: 0.95rem;
-    color: var(--muted);
-  }
-  footer {
-    padding: 24px;
-    text-align: center;
-    border-top: 1px solid var(--line);
-    font-size: 0.85rem;
-    color: var(--muted);
-  }
-  .social a {
-    color: var(--text);
-    text-decoration: none;
-    border-bottom: 1px solid var(--blue);
-    padding-bottom: 2px;
-  }
-  .social a:hover { color: #fff; border-bottom-color: #fff; }
-  @media (max-width: 480px) {
-    .divider { margin: 36px 0 28px; }
-    .cta { width: 100%; max-width: 320px; }
-  }
-</style>
+<title>Sitio CORCAP (borrador)</title>
+<meta name="claude:search" content="Sitio web de CORCAP Capital Investment con tres páginas: inicio, propiedades (ficha de un dúplex) y nuestro grupo. Fondo gris claro, azul marino, fotos de edificios y casas con esquinas redondeadas. Versión de prueba para revisar el diseño.">
+<meta name="description" content="Invertimos y desarrollamos oportunidades pensadas para el futuro de las familias. Conocé las propiedades de CORCAP y Live In en Paraguay.">
+<link rel="preload" href="fuentes/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
 </head>
-<body>
-<main>
-  <div class="logo" aria-label="CORCAP"><span class="cor">COR</span><span class="cap">CAP</span></div>
-  <div class="logo-sub">Capital Investment</div>
-
-  <div class="divider" aria-hidden="true"></div>
-
-  <h1>Estamos construyendo nuestro nuevo sitio.</h1>
-  <p class="lead">Muy pronto vas a encontrar acá nuestras propiedades, proyectos y todo lo que necesitás para tomar decisiones de inversión con criterio.</p>
-  <p class="tagline">Invertimos y desarrollamos oportunidades pensadas para el futuro de las familias.</p>
-
-  <a class="cta" href="https://wa.me/595981861111" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
-  <p class="phone">0981 861 111</p>
+<body class="p1">
+<a class="skip" href="#contenido">Ir al contenido</a>
+<header class="sec hd" style="--hh:66"><div class="stage"><a class="logo" href="index.html" style="--x:50.0;--y:14.0"><img src="assets/logo-corcap.svg" alt="CORCAP Capital Investment — inicio" width="70" height="40"></a><nav aria-label="Principal"><ul><li class="t navy" style="--x:618.7;--b:37.8;--s:13.9;--lh:20.6"><a href="index.html">Inicio</a></li><li class="t navy" style="--x:693.3;--b:37.8;--s:13.9;--lh:20.6"><a href="nosotros.html">Nosotros</a></li><li class="t navy" style="--x:782.6;--b:37.8;--s:13.9;--lh:20.6"><a href="propiedades.html">Propiedades</a></li><li class="t navy" style="--x:894.5;--b:37.8;--s:13.9;--lh:20.6"><a href="invertir.html">Invertí con nosotros</a></li><li class="t navy" style="--x:1054.7;--b:37.8;--s:13.9;--lh:20.6"><a href="contacto.html">Contacto</a></li></ul></nav></div></header>
+<main id="contenido">
+<section class="sec hero" style="--hh:581" aria-labelledby="h-hero"><div class="stage"><div class="box hero-bg" style="--x:47;--y:0;--w:1073;--h:581;--r:64;--ix:-243.8;--iy:-100.2;--iw:1383.1;--ih:772"><img src="assets/hero.jpg" alt="Torre de departamentos CORCAP contra el cielo" width="1383" height="772" loading="lazy" decoding="async"></div><h1 id="h-hero"><span class="t claro sora" style="--x:105.4;--b:220;--s:47.1;--lh:56">Invertimos</span><span class="t claro sora" style="--x:105.4;--b:271.1;--s:47.1;--lh:56">y desarrollamos</span><span class="t claro sora" style="--x:105.4;--b:334.9;--s:63.9;--lh:72">oportunidades</span></h1><p class="t claro" style="--x:105.4;--b:388.5;--s:20;--lh:26">pensadas para el futuro de las familias.</p><a class="pill pill-fill" style="--x:105.6;--y:429.1;--w:280.1;--h:36.8;--s:13.9" href="propiedades.html">Conocé nuestras propiedades</a></div></section>
+<section class="sec dest" style="--hh:563" aria-labelledby="h-dest"><div class="stage"><h2 id="h-dest"><span class="t navy b" style="--x:64.3;--b:90.2;--s:30;--lh:36">Nuestras</span><span class="t navy b" style="--x:64.3;--b:120.2;--s:30;--lh:36">propiedades</span><span class="t azul b" style="--x:64.3;--b:160.2;--s:40;--lh:48">destacadas</span></h2><p class="t gris" style="--x:64.3;--b:205.2;--s:20;--lh:25">Casas y departamentos <br>reales, con información <br>clara y acompañamiento <br>en cada paso. Elegí con <br>calma dónde empezar.</p><a class="pill pill-line" style="--x:64.3;--y:343.8;--w:134.3;--h:36.8;--s:13.9" href="propiedades.html">Ver todas</a><ul class="cards" aria-label="Propiedades destacadas"><li class="card" style="--x:367;--y:62;--w:235"><a href="propiedades.html"><div class="box cardimg" style="--x:0;--y:0;--w:235;--h:347;--r:20;--ix:-105;--iy:-145;--iw:438;--ih:584"><img src="assets/nova-curiel.jpg" alt="Dúplex Nova Curiel en San Lorenzo" width="438" height="584" loading="lazy" decoding="async"></div><h3 class="t navy b" style="--x:0;--b:371;--s:15;--lh:18">Nova Curiel</h3><p class="t gris sora" style="--x:0;--b:386;--s:10;--lh:12">Duplex<br>San Lorenzo</p></a></li><li class="card" style="--x:620;--y:62;--w:234"><a href="propiedades.html#san-bernardino"><div class="box cardimg" style="--x:0;--y:0;--w:234;--h:347;--r:20;--ix:-163;--iy:-271;--iw:482;--ih:645.3"><img src="assets/san-bernardino.jpg" alt="Propiedad construida en San Bernardino" width="482" height="645" loading="lazy" decoding="async"></div><h3 class="t navy b" style="--x:0;--b:371;--s:15;--lh:18">San Bernardino</h3><p class="t gris sora" style="--x:0;--b:386;--s:10;--lh:12">Propiedad construida<br>San Bernardino</p></a></li><li class="card" style="--x:872;--y:62;--w:234"><a href="propiedades.html#soholoft"><div class="box cardimg" style="--x:0;--y:0;--w:234;--h:347;--r:20;--ix:-42;--iy:-9;--iw:548;--ih:365.2"><img src="assets/soholoft.jpg" alt="Edificio SOHOLOFT en Asunción" width="548" height="365" loading="lazy" decoding="async"></div><h3 class="t navy b" style="--x:0;--b:371;--s:15;--lh:18">SOHOLOFT</h3><p class="t gris sora" style="--x:0;--b:386;--s:10;--lh:12">Departamento<br>Asunción</p></a></li></ul><button class="arr next" type="button" aria-label="Ver más propiedades" style="--x:1094.6;--y:219.7"><svg viewBox="0 0 23 23" aria-hidden="true"><circle cx="11.5" cy="11.5" r="11.15" fill="#ececec" stroke="#5b5b5b" stroke-width=".7"/><path d="M9.6 5.7 14.4 11.5 9.6 17.3" fill="none" stroke="#5b5b5b" stroke-width=".8"/></svg></button></div></section>
+<section class="sec grupo" style="--hh:522.2" aria-labelledby="h-grupo"><div class="stage"><div class="box grupo-img tint" style="--x:65;--y:0;--w:648;--h:407;--r:40;--ix:-56.9;--iy:-0.1;--iw:788.3;--ih:443.4"><img src="assets/grupo.jpg" alt="Equipo de CORCAP y Live In revisando planos" width="788" height="443" loading="lazy" decoding="async"><img class="lg lg1" src="assets/logo-corcap-blanco.svg" alt="CORCAP Capital Investment" width="218" height="122" style="--x:63;--y:140"><img class="lg lg2" src="assets/logo-livein-blanco.svg" alt="Live In" width="236" height="67" style="--x:349;--y:195"></div><h2 class="t navy b" style="--x:762.7;--b:51.6;--s:35;--lh:42" id="h-grupo">Nuestro Grupo</h2><p class="t gris" style="--x:764.7;--b:104.5;--s:20;--lh:25">CORCAP invierte y Live In <br>desarrolla. Un mismo grupo <br>familiar, con más de 12 años <br>construyendo oportunidades <br>en Asunción y alrededores.</p><a class="pill pill-line" style="--x:762.7;--y:272.3;--w:134.3;--h:36.8;--s:13.9" href="nosotros.html">Saber más</a></div></section>
 </main>
-<footer>
-  <span class="social">Seguinos en <a href="https://www.instagram.com/corcap_investment/" target="_blank" rel="noopener">@corcap_investment</a></span>
-</footer>
+<footer class="sec navybg" id="contacto" style="--hh:76.5"><div class="stage"><a class="pill pill-claro" href="https://wa.me/595981861111?text=Hola%2C%20quisiera%20hacer%20una%20consulta" target="_blank" rel="noopener" style="--x:105.3;--y:16.3;--w:134.3;--h:36.8;--s:13.9">Contactanos</a><img class="ico" src="assets/ico-tel.svg" alt="" width="13" height="13" style="--x:616.9;--y:34.4;--w:13;--h:13"><p class="t claro" style="--x:634.7;--b:44.9;--s:13.9;--lh:18"><a href="tel:+595981861111">+595 981 861 111</a></p><img class="ico" src="assets/ico-mail.svg" alt="" width="13" height="9" style="--x:781.7;--y:36.1;--w:13;--h:9"><p class="t claro" style="--x:799.3;--b:43.6;--s:13.9;--lh:18"><a href="mailto:corcap@corcap.us">corcap@corcap.us</a></p><img class="ico" src="assets/ico-ig.svg" alt="" width="12" height="11" style="--x:956.6;--y:35;--w:12;--h:11"><p class="t claro" style="--x:973.9;--b:43.7;--s:13.9;--lh:18"><a href="https://www.instagram.com/corcap_investment/" target="_blank" rel="noopener">@corcap_investment</a></p></div></footer>
+<script>
+(function(){
+var T={"Nova Curiel":"duplex","San Bernardino":"terreno","SOHOLOFT":"departamento","Soholoft":"departamento","Villa Morra Haus":"departamento","Edificio Morelia":"departamento"};
+var bs=document.querySelectorAll('.filtros .pill'),K=['terreno','duplex','departamento'],sel=null;
+function tipo(el){var h=el.querySelector('h2,h3');return h?T[h.textContent.trim()]:null}
+function aplicar(){
+bs.forEach(function(b,i){var on=sel===K[i];b.classList.toggle('pill-on',on);b.classList.toggle('pill-off',!on);b.setAttribute('aria-pressed',on)});
+var items=document.querySelectorAll('article.ficha,.strip .card,.fl-claro .kard');
+items.forEach(function(e){e.style.display=(!sel||tipo(e)===sel)?'':'none'});
+['.strip','.fl-claro'].forEach(function(s){var sec=document.querySelector(s);if(!sec)return;
+var its=sec.querySelectorAll('.card,.kard'),v=0;its.forEach(function(e){if(e.style.display!=='none')v++});
+sec.style.display=v?'':'none'});
+}
+bs.forEach(function(b,i){b.addEventListener('click',function(){sel=sel===K[i]?null:K[i];aplicar()})});
+aplicar();
+})();
+</script>
 </body>
 </html>
